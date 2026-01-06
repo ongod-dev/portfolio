@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | L'Artiste Hybride</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@200;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0d0d0d;
+            --accent: #d4af37; /* Or Classique */
+            --text: #f4f4f4;
+            --gray: #a0a0a0;
+            --dark-card: #1a1a1a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); color: var(--text); font-family: 'Montserrat', sans-serif; line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+
+        /* --- Navigation --- */
+        nav { padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; position: fixed; width: 100%; z-index: 1000; background: rgba(13, 13, 13, 0.95); border-bottom: 1px solid #222; }
+        .logo { font-size: 1.2rem; font-weight: 700; letter-spacing: 3px; color: var(--accent); }
+        .nav-links a { margin-left: 25px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* --- Hero --- */
+        .hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1574096079513-d8259312b785?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; }
+        .hero h1 { font-size: 4.5rem; }
+        .hero p { font-size: 1rem; color: var(--accent); letter-spacing: 5px; text-transform: uppercase; margin-top: 10px; }
+
+        /* --- Section Biographie --- */
+        .bio-container { display: flex; align-items: center; padding: 100px 10%; gap: 50px; flex-wrap: wrap; }
+        .bio-text { flex: 1; min-width: 300px; }
+        .bio-text h2 { font-size: 2.5rem; margin-bottom: 20px; color: var(--accent); }
+        .bio-text p { font-size: 1.1rem; color: var(--gray); margin-bottom: 15px; }
+        .bio-image { flex: 1; min-width: 400px; height: 600px; background: url('photo100.jpeg') center/cover; border: 1px solid var(--accent); outline: 15px solid #1a1a1a; outline-offset: -30px; }
+
+        /* --- Section Services --- */
+        .services { padding: 80px 10%; background: #080808; }
+        .services-header { text-align: center; margin-bottom: 60px; }
+        .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        
+        .service-column h3 { font-size: 2rem; margin-bottom: 30px; text-align: center; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 5px; }
+        .service-list { display: flex; flex-direction: column; gap: 20px; }
+        .service-item { background: var(--dark-card); padding: 25px; border-radius: 5px; transition: 0.3s; border-left: 0px solid var(--accent); }
+        .service-item:hover { border-left: 5px solid var(--accent); transform: translateX(10px); }
+        .service-item h4 { color: var(--accent); margin-bottom: 10px; font-size: 1.2rem; }
+        .service-item p { font-size: 0.9rem; color: var(--gray); }
+
+        /* --- Contact --- */
+        .contact { text-align: center; padding: 80px 10%; background: var(--accent); color: var(--bg); }
+        .btn { display: inline-block; padding: 15px 35px; background: var(--bg); color: var(--accent); font-weight: bold; margin-top: 30px; border-radius: 50px; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .services-grid { grid-template-columns: 1fr; }
+            .bio-image { height: 450px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PHOTOGRAPHE & BARMAN</div>
+        <div class="nav-links">
+            <a href="#bio">Bio</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>L'Art de l'Instant</h1>
+        <p>Photographie Culinaire & Mixologie Haute Couture</p>
+    </section>
+
+    <!-- BIOGRAPHIE -->
+    <section class="bio-container" id="bio">
+        <div class="bio-image"></div>
+        <div class="bio-text">
+            <h2>L'alchimie entre l'œil et le goût</h2>
+            <p>Je m'appelle <strong>JAPHET</strong>. Mon parcours est né d’une fascination pour les jeux de lumière et les détails visuels.</p>
+            <p>En tant que <strong>photographe</strong>, je traque la perfection d'une ombre, le reflet sur un verre de cristal ou l'émotion brute d'un portrait nocturne.</p>
+            <p>En tant que <strong>barman</strong>, j'applique la même rigueur : la précision du geste, l'équilibre des saveurs et l'esthétique du dressage. Pour moi, un cocktail est une photographie liquide, et une photo est un cocktail visuel que l'on déguste avec les yeux.</p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="services-header">
+            <h2 style="font-size: 3rem;">Mes Services</h2>
+            <p style="color: var(--accent);">Expertise double pour des projets uniques</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Colonne Photo -->
+            <div class="service-column">
+                <center><h3>Photographie</h3></center>
+                <div class="service-list">
+                    <div class="service-item">
+                        <h4>Photos</h4>
+                        <p>sceance couple , shooting studio , portraits professionels.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Vidéos</h4>
+                        <p>Vidéos portraits , vlog lifestyle.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Evènements</h4>
+                        <p>Mariages , Baptêmes , fiançailles , anniversaires.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne Barman -->
+            <div class="service-column">
+                <center><h3>Barman</h3></center>
+                <div class="service-list">
+                    <div class="service-item">
+                        <h4>Préparation et service de cocktails</h4>
+                        <p>Préparation et service de cocktails classiques et modernes, dans le respect des recettes et des attentes des clients.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Gestion du bar et du comptoir</h4>
+                        <p>Organisation et gestion quotidienne du bar et du comptoir, en veillant à la propreté, au bon service et à la satisfaction des clients.</p>
+                    </div>
+                    <div class="service-item">
+                        <h4>Formation initiation cocktails</h4>
+                        <p>Formation d’initiation aux cocktails : découverte des techniques de base, des recettes classiques et des règles essentielles du bar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2 style="font-size: 2.5rem;">Prêt à sublimer votre projet ?</h2>
+        <p>Disponible pour des missions partout au Togo.</p>
+        <a href="mailto:hermanstrateg@email.com" class="btn">DEMANDER UN DEVIS</a>
+    </section>
+
+    <footer style="text-align: center; padding: 30px; color: var(--gray); font-size: 0.8rem; background: #050505;">
+        <p>&copy; 2024 BIGKAPOGALLERY. Photographe & Barman Designer.</p>
+    </footer>
+
+</body>
+</html>
